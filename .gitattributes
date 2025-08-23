@@ -1,3 +1,5 @@
 *.csv filter=lfs diff=lfs merge=lfs -text
 *.mm filter=lfs diff=lfs merge=lfs -text
 *.safetensors filter=lfs diff=lfs merge=lfs -text
+Constitution_Nettoyage_Corpus/data/DataSet_Corpus/* filter=lfs diff=lfs merge=lfs -text
+Constitution_Nettoyage_Corpus/data/DataSet_Corpus.csv filter=lfs diff=lfs merge=lfs -text
