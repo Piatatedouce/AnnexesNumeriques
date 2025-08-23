@@ -5,7 +5,7 @@ Ce dépôt contient les annexes numériques du mémoire de Master :
 
 Il rassemble l'ensemble des fichiers, scripts et résultats permettant de reproduire les analyses effectuées dans le cadre du mémoire.
 
-## __Exécuter les scripts ou notebooks selon le flux souhaité :__
+## __Exécuter les scripts selon le flux souhaité :__
 Extraction → Nettoyage → LDA → Analyse réseau
 
 ## Cloner le dépôt :  
