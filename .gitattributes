@@ -24,3 +24,5 @@ Extraction/JeSuisPartout/1942/* filter=lfs diff=lfs merge=lfs -text
 Extraction/JeSuisPartout/1942_output/* filter=lfs diff=lfs merge=lfs -text
 Extraction/JeSuisPartout/1943/* filter=lfs diff=lfs merge=lfs -text
 Extraction/JeSuisPartout/1943_output/* filter=lfs diff=lfs merge=lfs -text
+Extraction/JeSuisPartout/1944/* filter=lfs diff=lfs merge=lfs -text
+Extraction/JeSuisPartout/1944_output/* filter=lfs diff=lfs merge=lfs -text
