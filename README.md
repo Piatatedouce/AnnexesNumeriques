@@ -32,5 +32,5 @@ AnnexesNumeriques/ # Script et résultats OCR
 ```bash
 git clone https://github.com/Piatatedouce/AnnexesNumeriques.git
 
-__Exécuter les scripts ou notebooks selon le flux souhaité :__
+## __Exécuter les scripts ou notebooks selon le flux souhaité :__
 Extraction → Nettoyage → LDA → Analyse réseau
