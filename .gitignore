@@ -1,0 +1,24 @@
+# Jupyter checkpoints
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Fichiers lourds à ne pas pusher par Git
+*.csv
+*.tsv
+*.xlsx
+*.mm
+*.mm.index
+*.model
+*.state
+*.pkl
+*.npy
+*.npz
+*.zip
+*.gz
+*.bin
+*.pt
+
+# Résultats et exports
+resultats/
+outputs/
